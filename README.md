@@ -1,11 +1,16 @@
-# English Grade Calculator for 1st & 2nd Year LMD
+# Grade Calculator for English Licence Students
 
 ![GitHub](https://img.shields.io/badge/license-MIT-blue)
-![GitHub](https://img.shields.io/badge/version-1.0.0-green)
+![GitHub](https://img.shields.io/badge/version-1.1.0-green)
 
-A simple and user-friendly web page to calculate grades for first and second year LMD students in the Department of English Language and Literature at the University of Mohamed Khider Biskra. This tool helps students calculate their overall grade based on TD and exam scores.
+A simple and user-friendly web page to calculate grades for English Licence students in the Department of English Language and Literature at the University of Mohamed Khider Biskra. This tool helps students calculate their overall grade based on TD and exam scores.
 
-**Live Demo:** [https://salahdev25.github.io/english-grade-calculator/](https://salahdev25.github.io/english-grade-calculator/)
+## Live Demo
+
+| Level | Link |
+|-------|------|
+| 1st & 2nd Year LMD | [https://salahdev25.github.io/english-grade-calculator/1st-2nd-year/](https://salahdev25.github.io/english-grade-calculator/1st-2nd-year/) |
+| 3rd Year LMD | [https://salahdev25.github.io/english-grade-calculator/3rd-year/](https://salahdev25.github.io/english-grade-calculator/3rd-year/) |
 
 ---
 
