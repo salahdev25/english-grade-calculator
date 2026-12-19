@@ -7,6 +7,8 @@ A simple and user-friendly web page to calculate grades for English Licence stud
 
 ## Live Demo
 
+**Main page:** [https://salahdev25.github.io/english-grade-calculator/](https://salahdev25.github.io/english-grade-calculator/)
+
 | Level | Link |
 |-------|------|
 | 1st & 2nd Year LMD | [https://salahdev25.github.io/english-grade-calculator/1st-2nd-year/](https://salahdev25.github.io/english-grade-calculator/1st-2nd-year/) |
