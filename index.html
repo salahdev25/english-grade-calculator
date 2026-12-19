@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Calculator for English Licence Students</title>
+  <style>
+    :root {
+      --primary-color: #667eea;
+      --secondary-color: #764ba2;
+      --accent-color: #f093fb;
+      --dark-color: #2d3748;
+      --border-color: #e2e8f0;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      --border-radius: 12px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: var(--dark-color);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .main-container {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-radius: var(--border-radius);
+      margin: 30px auto;
+      padding: 40px 30px;
+      box-shadow: var(--shadow);
+      width: calc(100% - 40px);
+      max-width: 900px;
+      flex: 1;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      text-align: center;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin: 0 0 0.5rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      text-align: center;
+      color: var(--secondary-color);
+      font-weight: 500;
+      margin: 0 0 0.5rem;
+    }
+
+    p.subtitle {
+      text-align: center;
+      color: #64748b;
+      margin: 0 0 2.5rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: white;
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-link::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    }
+
+    .card-link:hover,
+    .card-link:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      border-color: var(--primary-color);
+      outline: none;
+    }
+
+    .card-year {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--dark-color);
+      margin: 0 0 0.5rem;
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: #64748b;
+      margin: 0 0 1.25rem;
+    }
+
+    .card-btn {
+      display: inline-block;
+      padding: 0.6rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 600;
+      color: white;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    }
+
+    .footer {
+      background: linear-gradient(135deg, var(--dark-color), #1a202c);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .footer p { margin: 0; }
+    .footer a { color: var(--accent-color); text-decoration: none; font-weight: 600; transition: var(--transition); }
+    .footer a:hover { color: white; text-shadow: 0 0 10px var(--accent-color); }
+
+    @media (max-width: 768px) {
+      .main-container { margin: 15px auto; padding: 25px 15px; }
+      h1 { font-size: 1.6rem; }
+      h2 { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="main-container">
+    <h1>University Mohamed Khider Biskra</h1>
+    <h2>Department of English Language and Literature</h2>
+    <p class="subtitle">Grade Calculator for English Licence students. Choose your level:</p>
+
+    <div class="cards">
+      <a class="card-link" href="1st-2nd-year/">
+        <p class="card-year">1st &amp; 2nd Year</p>
+        <p class="card-desc">Calculate your grade for the first and second year.</p>
+        <span class="card-btn">Open calculator</span>
+      </a>
+
+      <a class="card-link" href="3rd-year/">
+        <p class="card-year">3rd Year</p>
+        <p class="card-desc">Calculate your grade for the third year.</p>
+        <span class="card-btn">Open calculator</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> - Designed with ❤️ by <a href="https://t.me/SalahDev" target="_blank" rel="noopener">Salah Dev</a></p>
+  </footer>
+
+  <script>
+    // Set the current year in the footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
